@@ -154,3 +154,5 @@ updater, and the process layout.
 ## Roadmap
 
 What comes next, including `kitchen migrate` (port an Electron or web app): [ROADMAP.md](ROADMAP.md).
+
+<img src="https://www.google-analytics.com/g/collect?v=2&amp;tid=G-RKFB16BPXJ&amp;cid=555.tauri-desktop-template&amp;en=page_view&amp;dl=https%3A%2F%2Fgithub.com%2Fadeelahmad%2Ftauri-desktop-template&amp;dt=tauri-desktop-template&amp;ep.repo=tauri-desktop-template" width="1" height="1" alt="">
